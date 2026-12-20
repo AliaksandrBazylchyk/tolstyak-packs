@@ -11,21 +11,21 @@
     {
       "id": "keyword-medium-2",
       "game": "keyword",
-      "version": 1,
+      "version": 2,
       "title": "Средние. Сборник 2",
       "count": 20
     },
     {
       "id": "crossword-3",
       "game": "crossword",
-      "version": 1,
+      "version": 2,
       "title": "Сборник 3",
       "count": 20
     },
     {
       "id": "scanword-3",
       "game": "scanword",
-      "version": 1,
+      "version": 2,
       "title": "Сборник 3",
       "count": 20
     }
