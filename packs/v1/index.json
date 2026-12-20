@@ -2,6 +2,58 @@
   "format": 1,
   "packs": [
     {
+      "id": "keyword-easy-1",
+      "game": "keyword",
+      "version": 2,
+      "title": "Лёгкие. Сборник 1",
+      "count": 20,
+      "d": "easy"
+    },
+    {
+      "id": "keyword-medium-1",
+      "game": "keyword",
+      "version": 2,
+      "title": "Средние. Сборник 1",
+      "count": 20,
+      "d": "medium"
+    },
+    {
+      "id": "keyword-hard-1",
+      "game": "keyword",
+      "version": 2,
+      "title": "Сложные. Сборник 1",
+      "count": 20,
+      "d": "hard"
+    },
+    {
+      "id": "crossword-1",
+      "game": "crossword",
+      "version": 2,
+      "title": "Сборник 1",
+      "count": 20
+    },
+    {
+      "id": "crossword-2",
+      "game": "crossword",
+      "version": 2,
+      "title": "Сборник 2",
+      "count": 20
+    },
+    {
+      "id": "scanword-1",
+      "game": "scanword",
+      "version": 2,
+      "title": "Сборник 1",
+      "count": 20
+    },
+    {
+      "id": "scanword-2",
+      "game": "scanword",
+      "version": 2,
+      "title": "Сборник 2",
+      "count": 20
+    },
+    {
       "id": "sudoku-mix-2",
       "game": "sudoku",
       "version": 1,
@@ -13,7 +65,8 @@
       "game": "keyword",
       "version": 2,
       "title": "Средние. Сборник 2",
-      "count": 20
+      "count": 20,
+      "d": "medium"
     },
     {
       "id": "crossword-3",
@@ -28,6 +81,70 @@
       "version": 2,
       "title": "Сборник 3",
       "count": 20
+    },
+    {
+      "id": "keyword-easy-2",
+      "game": "keyword",
+      "version": 1,
+      "title": "Лёгкие. Сборник 2",
+      "count": 20,
+      "d": "easy"
+    },
+    {
+      "id": "keyword-hard-2",
+      "game": "keyword",
+      "version": 1,
+      "title": "Сложные. Сборник 2",
+      "count": 20,
+      "d": "hard"
+    },
+    {
+      "id": "crossword-easy-1",
+      "game": "crossword",
+      "version": 1,
+      "title": "Лёгкие 9×11. Сборник 1",
+      "count": 50,
+      "d": "easy"
+    },
+    {
+      "id": "scanword-easy-1",
+      "game": "scanword",
+      "version": 1,
+      "title": "Лёгкие 9×11. Сборник 1",
+      "count": 50,
+      "d": "easy"
+    },
+    {
+      "id": "crossword-medium-1",
+      "game": "crossword",
+      "version": 1,
+      "title": "Средние 12×15. Сборник 1",
+      "count": 50,
+      "d": "medium"
+    },
+    {
+      "id": "scanword-medium-1",
+      "game": "scanword",
+      "version": 1,
+      "title": "Средние 12×15. Сборник 1",
+      "count": 50,
+      "d": "medium"
+    },
+    {
+      "id": "crossword-hard-1",
+      "game": "crossword",
+      "version": 1,
+      "title": "Сложные 16×22. Сборник 1",
+      "count": 50,
+      "d": "hard"
+    },
+    {
+      "id": "scanword-hard-1",
+      "game": "scanword",
+      "version": 1,
+      "title": "Сложные 16×22. Сборник 1",
+      "count": 50,
+      "d": "hard"
     }
   ]
 }
