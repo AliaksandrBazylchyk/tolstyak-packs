@@ -145,6 +145,69 @@
       "title": "Сложные 16×22. Сборник 1",
       "count": 50,
       "d": "hard"
+    },
+    {
+      "id": "nonogram-20-1",
+      "game": "nonogram",
+      "version": 1,
+      "title": "Картинки 20×20. Сборник 1",
+      "count": 36
+    },
+    {
+      "id": "nonogram-20-2",
+      "game": "nonogram",
+      "version": 1,
+      "title": "Картинки 20×20. Сборник 2",
+      "count": 35
+    },
+    {
+      "id": "nonogram-20-3",
+      "game": "nonogram",
+      "version": 1,
+      "title": "Картинки 20×20. Сборник 3",
+      "count": 35
+    },
+    {
+      "id": "nonogram-25-1",
+      "game": "nonogram",
+      "version": 1,
+      "title": "Картинки 25×25. Сборник 1",
+      "count": 27
+    },
+    {
+      "id": "nonogram-25-2",
+      "game": "nonogram",
+      "version": 1,
+      "title": "Картинки 25×25. Сборник 2",
+      "count": 27
+    },
+    {
+      "id": "nonogram-25-3",
+      "game": "nonogram",
+      "version": 1,
+      "title": "Картинки 25×25. Сборник 3",
+      "count": 27
+    },
+    {
+      "id": "nonogram-30-1",
+      "game": "nonogram",
+      "version": 1,
+      "title": "Картинки 30×30. Сборник 1",
+      "count": 28
+    },
+    {
+      "id": "nonogram-30-2",
+      "game": "nonogram",
+      "version": 1,
+      "title": "Картинки 30×30. Сборник 2",
+      "count": 28
+    },
+    {
+      "id": "nonogram-30-3",
+      "game": "nonogram",
+      "version": 1,
+      "title": "Картинки 30×30. Сборник 3",
+      "count": 28
     }
   ]
 }

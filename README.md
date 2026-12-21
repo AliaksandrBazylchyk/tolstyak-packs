@@ -19,3 +19,7 @@
 и распространяются на условиях [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ru).
 Слова отобраны с помощью OpenCorpora (CC BY-SA 3.0) и wordfreq (CC BY-SA 4.0).
 Источники и авторы перечислены в приложении на экране «О приложении».
+
+Картинки японских кроссвордов в сборниках `nonogram-20-*`, `nonogram-25-*`, `nonogram-30-*` сделаны по иконкам
+[game-icons.net](https://game-icons.net) ([CC BY 3.0](https://creativecommons.org/licenses/by/3.0/deed.ru)):
+силуэты переведены в сетку, часть клеток изменена. Автор каждого рисунка указан в поле `a` головоломки.
